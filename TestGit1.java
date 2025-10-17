@@ -4,5 +4,6 @@ public class TestGit1{
         System.out.println("修改测试1");
         System.out.println("修改测试2");
         System.out.println("修改测试3");
+        System.out.println("修改测试4");
     }
 }
